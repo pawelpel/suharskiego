@@ -16,8 +16,8 @@ CONVERTIBLE_SUFFIXES = {".png", ".jpeg"}
 JOKE_WIDTHS = (720, 1080, 1440)
 # Keep in sync with the srcset attributes of the logos in index.html.
 LOGO_WIDTHS = {
-    Path("logo.PNG"): (96, 256),
-    Path("logo_text.PNG"): (640, 1385),
+    Path("logo/logo.PNG"): (96, 256),
+    Path("logo/logo_text.PNG"): (640, 1385),
 }
 WEBP_QUALITY = 80
 
